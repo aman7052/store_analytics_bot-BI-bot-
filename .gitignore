@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large LLM Model Weights (>100MB blocked by GitHub)
+models/*.gguf
+models/*.bin
+models/*.safetensors
+*.gguf
+
+# Environment & Credentials
+.env
+.env.local
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary outputs & logs
+*.log
+scratch/
